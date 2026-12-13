@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N CNNGPU
+#PBS -l walltime=10:10:10
+#PBS -l select=1:mem=64gb:ncpus=16:ngpus=1
+
+cd $HOME/CNN/Old/ML/src/generation/
+
+source ~/miniforge3/bin/activate
+conda activate base
+
+python scripts/data_generation/0926_gen_18.py

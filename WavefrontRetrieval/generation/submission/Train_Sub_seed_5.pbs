@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N seed_5
+#PBS -l walltime=08:00:00
+#PBS -l select=1:mem=24gb:ncpus=1:ngpus=1
+
+cd $HOME/CNN/Old/ML/src/generation/
+
+source ~/miniforge3/bin/activate
+conda activate base
+
+python scripts/training/train_PIL_seeds.py 5

@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N sqrt_bigger
+#PBS -l walltime=16:00:00
+#PBS -l select=1:mem=24gb:ncpus=1:ngpus=1
+
+cd $HOME/CNN/Old/ML/src/generation/
+
+source ~/miniforge3/bin/activate
+conda activate base
+
+python scripts/training/Train_PIL_norms_09.py

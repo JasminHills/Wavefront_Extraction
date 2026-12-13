@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# trained models and generated simulation data (regenerate with the scripts)
+WavefrontRetrieval/generation/models/
+WavefrontRetrieval/generation/*256/
+WavefrontRetrieval/generation/data_15000/
+*.pth
+*.fits
+
+# figure outputs written by the notebooks
+*.svg
